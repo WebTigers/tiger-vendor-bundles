@@ -12,10 +12,10 @@
     },
     "aws/aws-sdk-php": {
       "^3": {
-        "version": "3.408.1",
-        "url": "https://github.com/WebTigers/tiger-vendor-bundles/releases/download/aws-aws-sdk-php-3.408.1/bundle.tar.gz",
-        "sha256": "92476aa7f04b9fb8e6e02dc74583a6b3538cee4511d59781dfb3fa7b85c3992e",
-        "built": "2026-11-28T06:07:40Z"
+        "version": "3.409.0",
+        "url": "https://github.com/WebTigers/tiger-vendor-bundles/releases/download/aws-aws-sdk-php-3.409.0/bundle.tar.gz",
+        "sha256": "dcbc392773e2c12a550b1228a0f40aeb80ce5855e3962c43806fa64307ba4260",
+        "built": "2026-11-30T06:12:07Z"
       }
     }
   }
