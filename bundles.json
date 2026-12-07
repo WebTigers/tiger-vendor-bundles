@@ -4,10 +4,10 @@
   "bundles": {
     "guzzlehttp/guzzle": {
       "^7": {
-        "version": "7.17.2",
-        "url": "https://github.com/WebTigers/tiger-vendor-bundles/releases/download/guzzlehttp-guzzle-7.17.2/bundle.tar.gz",
-        "sha256": "fe01dceb202cf3ced9ba34a6ce2ae80185227a94992a6cfeff2251414f4022e9",
-        "built": "2026-12-02T06:10:23Z"
+        "version": "7.17.4",
+        "url": "https://github.com/WebTigers/tiger-vendor-bundles/releases/download/guzzlehttp-guzzle-7.17.4/bundle.tar.gz",
+        "sha256": "7dc6805d24338ef3937206cb55374fadff3caa48b985f6441b9c33e682ab5ab8",
+        "built": "2026-12-07T06:11:44Z"
       }
     },
     "aws/aws-sdk-php": {
