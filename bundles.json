@@ -4,18 +4,18 @@
   "bundles": {
     "guzzlehttp/guzzle": {
       "^7": {
-        "version": "7.19.0",
-        "url": "https://github.com/WebTigers/tiger-vendor-bundles/releases/download/guzzlehttp-guzzle-7.19.0/bundle.tar.gz",
-        "sha256": "7947b1aec162665d0613e44ebe028d5175c913b9e8c1b5c56e61e74443846a13",
-        "built": "2026-12-16T06:07:08Z"
+        "version": "7.19.1",
+        "url": "https://github.com/WebTigers/tiger-vendor-bundles/releases/download/guzzlehttp-guzzle-7.19.1/bundle.tar.gz",
+        "sha256": "b291edbfd6342274450ce052c2caab05cf1b4b4bf48ce945d883fd2e12fd1520",
+        "built": "2026-12-17T06:07:09Z"
       }
     },
     "aws/aws-sdk-php": {
       "^3": {
-        "version": "3.415.0",
-        "url": "https://github.com/WebTigers/tiger-vendor-bundles/releases/download/aws-aws-sdk-php-3.415.0/bundle.tar.gz",
-        "sha256": "07e22c6383ead521d42a4554615bf76ddc4e6cafb2c94f42a211d7f43b2c5f93",
-        "built": "2026-12-16T06:07:15Z"
+        "version": "3.415.1",
+        "url": "https://github.com/WebTigers/tiger-vendor-bundles/releases/download/aws-aws-sdk-php-3.415.1/bundle.tar.gz",
+        "sha256": "68f373e6754c3d626a0c90a5122713e979f3daac75c478fa8365e59c88816b95",
+        "built": "2026-12-17T06:07:17Z"
       }
     }
   }
